@@ -1,0 +1,259 @@
+{
+  "per_cell": {
+    "B0005": {
+      "ambient_C": 24,
+      "n_cycles": 168,
+      "rf": {
+        "rmse_soh": 0.0411,
+        "mae_soh": 0.0304
+      },
+      "lstm": {
+        "rmse_soh": 0.0155,
+        "mae_soh": 0.013
+      }
+    },
+    "B0006": {
+      "ambient_C": 24,
+      "n_cycles": 168,
+      "rf": {
+        "rmse_soh": 0.0723,
+        "mae_soh": 0.0666
+      },
+      "lstm": {
+        "rmse_soh": 0.062,
+        "mae_soh": 0.0586
+      }
+    },
+    "B0007": {
+      "ambient_C": 24,
+      "n_cycles": 168,
+      "rf": {
+        "rmse_soh": 0.0268,
+        "mae_soh": 0.0201
+      },
+      "lstm": {
+        "rmse_soh": 0.0343,
+        "mae_soh": 0.0294
+      }
+    },
+    "B0018": {
+      "ambient_C": 24,
+      "n_cycles": 132,
+      "rf": {
+        "rmse_soh": 0.0608,
+        "mae_soh": 0.0544
+      },
+      "lstm": {
+        "rmse_soh": 0.0345,
+        "mae_soh": 0.031
+      }
+    },
+    "B0029": {
+      "ambient_C": 43,
+      "n_cycles": 40,
+      "rf": {
+        "rmse_soh": 0.0136,
+        "mae_soh": 0.0103
+      },
+      "lstm": {
+        "rmse_soh": 0.0221,
+        "mae_soh": 0.0184
+      }
+    },
+    "B0030": {
+      "ambient_C": 43,
+      "n_cycles": 40,
+      "rf": {
+        "rmse_soh": 0.0245,
+        "mae_soh": 0.0188
+      },
+      "lstm": {
+        "rmse_soh": 0.058,
+        "mae_soh": 0.055
+      }
+    },
+    "B0031": {
+      "ambient_C": 43,
+      "n_cycles": 40,
+      "rf": {
+        "rmse_soh": 0.0137,
+        "mae_soh": 0.013
+      },
+      "lstm": {
+        "rmse_soh": 0.0194,
+        "mae_soh": 0.0163
+      }
+    },
+    "B0032": {
+      "ambient_C": 43,
+      "n_cycles": 40,
+      "rf": {
+        "rmse_soh": 0.012,
+        "mae_soh": 0.011
+      },
+      "lstm": {
+        "rmse_soh": 0.0209,
+        "mae_soh": 0.0179
+      }
+    },
+    "B0034": {
+      "ambient_C": 24,
+      "n_cycles": 195,
+      "rf": {
+        "rmse_soh": 0.1074,
+        "mae_soh": 0.1015
+      },
+      "lstm": {
+        "rmse_soh": 0.1989,
+        "mae_soh": 0.1932
+      }
+    },
+    "B0036": {
+      "ambient_C": 24,
+      "n_cycles": 195,
+      "rf": {
+        "rmse_soh": 0.0688,
+        "mae_soh": 0.0639
+      },
+      "lstm": {
+        "rmse_soh": 0.0172,
+        "mae_soh": 0.015
+      }
+    },
+    "B0045": {
+      "ambient_C": 4,
+      "n_cycles": 70,
+      "rf": {
+        "rmse_soh": 0.068,
+        "mae_soh": 0.0647
+      },
+      "lstm": {
+        "rmse_soh": 0.0455,
+        "mae_soh": 0.0403
+      }
+    },
+    "B0046": {
+      "ambient_C": 4,
+      "n_cycles": 69,
+      "rf": {
+        "rmse_soh": 0.0693,
+        "mae_soh": 0.0633
+      },
+      "lstm": {
+        "rmse_soh": 0.0297,
+        "mae_soh": 0.0245
+      }
+    },
+    "B0047": {
+      "ambient_C": 4,
+      "n_cycles": 69,
+      "rf": {
+        "rmse_soh": 0.0403,
+        "mae_soh": 0.0377
+      },
+      "lstm": {
+        "rmse_soh": 0.0509,
+        "mae_soh": 0.049
+      }
+    },
+    "B0048": {
+      "ambient_C": 4,
+      "n_cycles": 69,
+      "rf": {
+        "rmse_soh": 0.031,
+        "mae_soh": 0.0287
+      },
+      "lstm": {
+        "rmse_soh": 0.0171,
+        "mae_soh": 0.0127
+      }
+    },
+    "B0053": {
+      "ambient_C": 4,
+      "n_cycles": 55,
+      "rf": {
+        "rmse_soh": 0.0399,
+        "mae_soh": 0.0348
+      },
+      "lstm": {
+        "rmse_soh": 0.0331,
+        "mae_soh": 0.026
+      }
+    },
+    "B0054": {
+      "ambient_C": 4,
+      "n_cycles": 101,
+      "rf": {
+        "rmse_soh": 0.0626,
+        "mae_soh": 0.0457
+      },
+      "lstm": {
+        "rmse_soh": 0.0591,
+        "mae_soh": 0.0505
+      }
+    },
+    "B0055": {
+      "ambient_C": 4,
+      "n_cycles": 101,
+      "rf": {
+        "rmse_soh": 0.1473,
+        "mae_soh": 0.1215
+      },
+      "lstm": {
+        "rmse_soh": 0.0699,
+        "mae_soh": 0.0646
+      }
+    },
+    "B0056": {
+      "ambient_C": 4,
+      "n_cycles": 101,
+      "rf": {
+        "rmse_soh": 0.0701,
+        "mae_soh": 0.0466
+      },
+      "lstm": {
+        "rmse_soh": 0.0655,
+        "mae_soh": 0.0563
+      }
+    }
+  },
+  "summary": {
+    "protocol": "leave-one-cell-out SOH estimation over 18 real NASA cells across 3 ambient temperatures",
+    "cells": [
+      "B0005",
+      "B0006",
+      "B0007",
+      "B0018",
+      "B0029",
+      "B0030",
+      "B0031",
+      "B0032",
+      "B0034",
+      "B0036",
+      "B0045",
+      "B0046",
+      "B0047",
+      "B0048",
+      "B0053",
+      "B0054",
+      "B0055",
+      "B0056"
+    ],
+    "soh_rmse_all_cells": {
+      "rf": {
+        "mean": 0.0539,
+        "median": 0.0509
+      },
+      "lstm": {
+        "mean": 0.0474,
+        "median": 0.0344
+      }
+    },
+    "soh_rmse_by_temperature_rf": {
+      "4C": 0.0661,
+      "24C": 0.0629,
+      "43C": 0.0159
+    },
+    "canonical_4cell_soh_rmse_rf": 0.0502
+  }
+}
