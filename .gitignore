@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Raw NASA data (590 MB) — reproducibly re-downloaded via src/get_data.py
+data/
+# Regenerable analytics DB (rebuilt by src/db.py)
+results/battery.db

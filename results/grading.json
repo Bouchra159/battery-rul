@@ -1,0 +1,73 @@
+{
+  "grading_full_discharge": {
+    "n": 1821,
+    "accuracy": 0.786,
+    "over_grade_rate": 0.144,
+    "under_grade_rate": 0.07,
+    "confusion": [
+      [
+        1149,
+        102,
+        0
+      ],
+      [
+        228,
+        283,
+        25
+      ],
+      [
+        0,
+        34,
+        0
+      ]
+    ],
+    "soh_rmse": 0.061,
+    "true_grade_mix": {
+      "A: high-value reuse": 1251,
+      "B: second-life storage": 536,
+      "C: recycle": 34
+    }
+  },
+  "speed_sweep": [
+    {
+      "frac": 1.0,
+      "soh_rmse": 0.061,
+      "grading_accuracy": 0.786,
+      "over_grade_rate": 0.144,
+      "est_minutes": 58.6
+    },
+    {
+      "frac": 0.5,
+      "soh_rmse": 0.0827,
+      "grading_accuracy": 0.688,
+      "over_grade_rate": 0.084,
+      "est_minutes": 29.3
+    },
+    {
+      "frac": 0.33,
+      "soh_rmse": 0.0838,
+      "grading_accuracy": 0.669,
+      "over_grade_rate": 0.093,
+      "est_minutes": 19.3
+    },
+    {
+      "frac": 0.25,
+      "soh_rmse": 0.0678,
+      "grading_accuracy": 0.713,
+      "over_grade_rate": 0.109,
+      "est_minutes": 14.6
+    },
+    {
+      "frac": 0.15,
+      "soh_rmse": 0.0723,
+      "grading_accuracy": 0.656,
+      "over_grade_rate": 0.199,
+      "est_minutes": 8.8
+    }
+  ],
+  "grade_thresholds": {
+    "A": "SOH>=0.80",
+    "B": "0.65<=SOH<0.80",
+    "C": "SOH<0.65"
+  }
+}

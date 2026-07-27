@@ -1,0 +1,159 @@
+{
+  "fleet_size": 18,
+  "grade_counts": {
+    "A": 11,
+    "B": 5,
+    "C": 2
+  },
+  "needs_confirmatory_test": 3,
+  "impact_this_fleet": {
+    "n_cells": 18,
+    "n_second_life": 16,
+    "n_recycle": 2,
+    "second_life_rate_pct": 88.9,
+    "reused_kwh": 0.1,
+    "value_recovered_usd": 6.0,
+    "co2_avoided_kg": 7.0
+  },
+  "impact_scaled_100GWh": {
+    "retired_capacity_processed_GWh": 100.0,
+    "diversion_efficiency_pct": 74.4,
+    "reused_GWh": 74.4,
+    "value_recovered_usd_M": 4464.0,
+    "co2_avoided_tonnes": 5580580.0
+  },
+  "assumptions": {
+    "cell_nominal_Wh": 7.4,
+    "secondlife_value_per_kWh_usd": 60.0,
+    "manufacturing_kg_CO2_per_kWh": 75.0,
+    "secondlife_min_soh": 0.65
+  },
+  "cells": [
+    {
+      "cell": "B0005",
+      "ambient_C": 24,
+      "soh_estimate": 0.64,
+      "grade": "C",
+      "decision": "confirm with full test"
+    },
+    {
+      "cell": "B0006",
+      "ambient_C": 24,
+      "soh_estimate": 0.716,
+      "grade": "B",
+      "decision": "confirm with full test"
+    },
+    {
+      "cell": "B0007",
+      "ambient_C": 24,
+      "soh_estimate": 0.808,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0018",
+      "ambient_C": 24,
+      "soh_estimate": 0.836,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0029",
+      "ambient_C": 43,
+      "soh_estimate": 0.921,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0030",
+      "ambient_C": 43,
+      "soh_estimate": 0.908,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0031",
+      "ambient_C": 43,
+      "soh_estimate": 0.91,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0032",
+      "ambient_C": 43,
+      "soh_estimate": 0.896,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0034",
+      "ambient_C": 24,
+      "soh_estimate": 0.643,
+      "grade": "C",
+      "decision": "confirm with full test"
+    },
+    {
+      "cell": "B0036",
+      "ambient_C": 24,
+      "soh_estimate": 0.9,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0045",
+      "ambient_C": 4,
+      "soh_estimate": 0.757,
+      "grade": "B",
+      "decision": "reuse (second-life)"
+    },
+    {
+      "cell": "B0046",
+      "ambient_C": 4,
+      "soh_estimate": 0.726,
+      "grade": "B",
+      "decision": "reuse (second-life)"
+    },
+    {
+      "cell": "B0047",
+      "ambient_C": 4,
+      "soh_estimate": 0.788,
+      "grade": "B",
+      "decision": "reuse (second-life)"
+    },
+    {
+      "cell": "B0048",
+      "ambient_C": 4,
+      "soh_estimate": 0.862,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0053",
+      "ambient_C": 4,
+      "soh_estimate": 0.929,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0054",
+      "ambient_C": 4,
+      "soh_estimate": 0.829,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0055",
+      "ambient_C": 4,
+      "soh_estimate": 0.811,
+      "grade": "A",
+      "decision": "reuse (high value)"
+    },
+    {
+      "cell": "B0056",
+      "ambient_C": 4,
+      "soh_estimate": 0.798,
+      "grade": "B",
+      "decision": "reuse (second-life)"
+    }
+  ]
+}
