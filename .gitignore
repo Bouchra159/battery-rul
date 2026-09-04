@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 # Raw NASA data (590 MB) — reproducibly re-downloaded via src/get_data.py
-data/
+# (anchored to repo root so it does not swallow e.g. powerbi/data/)
+/data/
 # Regenerable analytics DB (rebuilt by src/db.py)
 results/battery.db
